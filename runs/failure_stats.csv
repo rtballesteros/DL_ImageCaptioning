@@ -1,0 +1,4 @@
+model,distinct_captions_pct,vocab_used,unsupported_word_pct,mean_len
+attention,90.9,347,41.33531788220285,9.49
+baseline,82.3,387,48.6432825943084,9.153
+references,,3131,,10.8606

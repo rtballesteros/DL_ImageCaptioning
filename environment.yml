@@ -1,0 +1,19 @@
+#   conda env create -f environment.yml
+#   conda activate caption-crusaders
+#
+# PyTorch is not included here; install it separately (see README).
+#
+name: caption-crusaders
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - numpy
+      - pandas
+      - matplotlib
+      - pillow
+      - jupyterlab
+      - ipykernel
+      - pycocoevalcap
