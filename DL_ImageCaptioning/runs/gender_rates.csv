@@ -1,0 +1,4 @@
+source,male_pct,female_pct,mismatch_pct,neutral_when_known_pct,male_to_female_ratio
+references (all 5),34.660000000000004,20.0,,,1.733
+attention,35.9,23.9,9.643605870020965,15.723270440251572,1.502092050209205
+baseline,42.3,24.0,9.014675052410901,16.771488469601678,1.7625
